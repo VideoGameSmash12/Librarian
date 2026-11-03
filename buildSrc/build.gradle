@@ -1,0 +1,17 @@
+repositories {
+    gradlePluginPortal()
+    maven {
+        name = "Fabric"
+        url = "https://maven.fabricmc.net/"
+    }
+    maven {
+        name = "Ornithe"
+        url = "https://maven.ornithemc.net/releases"
+    }
+}
+
+dependencies {
+    implementation 'net.fabricmc.fabric-loom-remap:net.fabricmc.fabric-loom-remap.gradle.plugin:1.18-SNAPSHOT'
+    implementation 'net.fabricmc.fabric-loom:net.fabricmc.fabric-loom.gradle.plugin:1.18-SNAPSHOT'
+    implementation 'net.ornithemc:ploceus:1.18.1'
+}

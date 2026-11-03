@@ -1,0 +1,9 @@
+plugins {
+    id 'net.fabricmc.fabric-loom'
+    id 'net.ornithemc.ploceus'
+}
+
+dependencies {
+    mappings ploceus.featherMappings("2")
+    ploceus.dependOsl("0.22.0")
+}
