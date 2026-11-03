@@ -419,11 +419,13 @@ public abstract class CreativeModeInventoryScreenMixin extends Screen
 				return;
 			}
 
+			Librarian.getLogger().info("MODIFIERS {}", input.modifiers());
+
 			// Built-in key binds
 			switch (input.modifiers())
 			{
 				// CTRL
-				case InputConstants.MOD_CONTROL ->
+				case 64 ->
 				{
 					// R
 					if (input.key() == InputConstants.KEY_R)
@@ -433,7 +435,7 @@ public abstract class CreativeModeInventoryScreenMixin extends Screen
 					}
 				}
 				// ALT
-				case InputConstants.MOD_ALT ->
+				case 256 ->
 				{
 					// LEFT ARROW
 					if (input.key() == InputConstants.KEY_LEFT)
@@ -449,7 +451,7 @@ public abstract class CreativeModeInventoryScreenMixin extends Screen
 					}
 				}
 				// SHIFT
-				case InputConstants.MOD_SHIFT ->
+				case 1 ->
 				{
 					// LEFT ARROW
 					if (input.key() == InputConstants.KEY_LEFT)
@@ -465,7 +467,7 @@ public abstract class CreativeModeInventoryScreenMixin extends Screen
 					}
 				}
 				// ALT + SHIFT
-				case InputConstants.MOD_ALT + InputConstants.MOD_SHIFT ->
+				case 256 + 1 ->
 				{
 					// LEFT ARROW
 					if (input.key() == InputConstants.KEY_LEFT)
